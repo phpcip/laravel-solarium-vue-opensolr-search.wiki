@@ -1,6 +1,9 @@
 Welcome to the laravel-solarium-vue-opensolr-search wiki!
 
 This is a tutorial project on how to create your first laravel application with solr, using a few embedded technologies.
+
+I've also included a mixin for Vue inside Laravel 6. Perhaps that'll help someone struggling with getting mixins to work with your Laravel Vue components.
+
 Requirements:
 - Laravel 6+ bundled with Vue
 - Composer
